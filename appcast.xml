@@ -6,6 +6,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Recall</title>
         <item>
+            <title>0.1.20</title>
+            <pubDate>Sun, 29 Nov 2026 11:29:19 -0500</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Adds **Test Timecode** in Settings → Automation to emit LTC without creating a recording.
+- Restarts LTC output if macOS stops the audio engine after an output-device configuration change, resuming at the current timecode position.
+]]></description>
+            <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.20/MixAudit-macOS.zip" length="6014506" type="application/octet-stream" sparkle:edSignature="4HjgJshvVgtyk/kSLH3cz+6tlc97EU7Vw7wumOwLTCld7WUg21PlHQDzIYc/xAkC2D1/d/e+3/g0Wkdpwo9iCg=="/>
+        </item>
+        <item>
             <title>0.1.19</title>
             <pubDate>Mon, 23 Nov 2026 21:42:09 -0500</pubDate>
             <sparkle:version>20</sparkle:version>
@@ -28,19 +39,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.18/Recall-macOS.zip" length="2296355" type="application/octet-stream" sparkle:edSignature="VYrthnzfqGcscBsnlPQ8j5vtVZURPIbs5qsilLZyHpFtMOfNU05rtq7O92qADdABWMwxu6aoPmJwp//7rJWYCA=="/>
         </item>
-        <item>
-            <title>0.1.17</title>
-            <pubDate>Mon, 23 Nov 2026 14:50:57 -0500</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Speeds up starting-mix restore and DAW seeks by skipping controls already at the recorded value and batching the remaining changes.
-]]></description>
-            <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.17/Recall-macOS.zip" length="2249573" type="application/octet-stream" sparkle:edSignature="AWAfsBiwXevWdafMQXkoMCdmJw9Yi4oonArx/h9NtXRRh0Mq1YmkuMypUeVTIY6Qc8fduZ2WTmOt92+123pTDQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: s9WIre8YCxpVji95K5Kf12h2LV046Tx1YQImYFQ4VW/5nadXm1ar/6GQvMT1N2f+FwtU3HBaIbjFIy9S/4XODQ==
-length: 3166
+edSignature: 5WRz5+eef2EUlDwT4UWTUG/cPBdhabK8sAZtE1Ex8jyVK93AqRjB2IBgk2S8isjDZ4ylguvjUR8L9TDqMOu9Dg==
+length: 3270
 -->
