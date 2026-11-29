@@ -6,6 +6,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Recall</title>
         <item>
+            <title>0.1.23</title>
+            <pubDate>Sun, 29 Nov 2026 17:54:32 -0500</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>0.1.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Adds **Save LTC Diagnostics…** under **Settings → Automation**. The report timestamps Core Audio configuration changes, render activity, and output recovery attempts without recording audio.
+]]></description>
+            <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.23/MixAudit-macOS.zip" length="6508633" type="application/octet-stream" sparkle:edSignature="SH4mvOqJVQwchZvyD23T2MPQxab3u8aXDAFhvyGoRFAZfzlLR+CuIyHZURw0Jm20nsk+6teMLSdodCpH0zWQAw=="/>
+        </item>
+        <item>
             <title>0.1.22</title>
             <pubDate>Sun, 29 Nov 2026 17:43:02 -0500</pubDate>
             <sparkle:version>23</sparkle:version>
@@ -27,20 +37,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.21/MixAudit-macOS.zip" length="6488405" type="application/octet-stream" sparkle:edSignature="5C1WvIDNzjC4PscurPkgwrVq1GO1Z68iFXRUEF0q+0hhA+Pe3joWLNkv0tOUdo8NlArpLISr5kJVTBqelJpUBw=="/>
         </item>
-        <item>
-            <title>0.1.20</title>
-            <pubDate>Sun, 29 Nov 2026 11:29:19 -0500</pubDate>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Adds **Test Timecode** in Settings → Automation to emit LTC without creating a recording.
-- Restarts LTC output if macOS stops the audio engine after an output-device configuration change, resuming at the current timecode position.
-]]></description>
-            <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.20/MixAudit-macOS.zip" length="6014506" type="application/octet-stream" sparkle:edSignature="4HjgJshvVgtyk/kSLH3cz+6tlc97EU7Vw7wumOwLTCld7WUg21PlHQDzIYc/xAkC2D1/d/e+3/g0Wkdpwo9iCg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: j6/s5PuhmQfQGDtrH8MFhTcobN6WOtiVxKTUeYO7anLX11Z7BbtAva+NSY/fSBpdPETaZFxbjlpoHKqmRVQqDw==
-length: 3294
+edSignature: XzVbN3/NLTxpL0MX3vv8XXji1K/l2EkXMBcQaYOkDiV6w+eXlexM3j1a7BIGsW/QVsBTepZEkb6MqgtANUpZDQ==
+length: 3253
 -->
