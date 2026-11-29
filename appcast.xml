@@ -6,6 +6,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Recall</title>
         <item>
+            <title>0.1.22</title>
+            <pubDate>Sun, 29 Nov 2026 17:43:02 -0500</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>0.1.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Mix Audit keeps LTC output running through routine audio configuration notices. It reopens the output only when the engine is missing or render callbacks stall, avoiding unnecessary restarts during recording.
+]]></description>
+            <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.22/MixAudit-macOS.zip" length="6485828" type="application/octet-stream" sparkle:edSignature="jQ4IIZFxfdyTpwQItxJg8dt8LBwNoCCR1rfF3Is1Fs8Tom25aBIIkQEWjb6AxLeqJ4coJkNem2ToWmnD7AX2BQ=="/>
+        </item>
+        <item>
             <title>0.1.21</title>
             <pubDate>Sun, 29 Nov 2026 17:34:22 -0500</pubDate>
             <sparkle:version>22</sparkle:version>
@@ -28,22 +38,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.20/MixAudit-macOS.zip" length="6014506" type="application/octet-stream" sparkle:edSignature="4HjgJshvVgtyk/kSLH3cz+6tlc97EU7Vw7wumOwLTCld7WUg21PlHQDzIYc/xAkC2D1/d/e+3/g0Wkdpwo9iCg=="/>
         </item>
-        <item>
-            <title>0.1.19</title>
-            <pubDate>Mon, 23 Nov 2026 21:42:09 -0500</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Recall is now Mix Audit. Existing sessions and workspaces can still be opened.
-- Redesigned Record, Playback, Settings, and Playback Review with the new app icon and menu bar controls.
-- Test playback supports 15-second skip buttons and 5-second arrow-key skips.
-- Initial playback and seeks skip mixer values that already match and restore changed controls in bounded batches.
-]]></description>
-            <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.19/MixAudit-macOS.zip" length="6439532" type="application/octet-stream" sparkle:edSignature="9Sw6pPjIRgJx1DLuYU5hkIyMAyxaBlEm9capsi9IdMZPXehfvKxbgcSV1J+v9Ttv3lY6BqZCYwPNg6d9u9TLAg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: /PkeVUDkaQobyfzgL25clW8D5P7eFjTRtdPjNvWfba5x5lmZJ6r9jIGCeTJyHkuNrmAb1C1lakOs9OKTOwpICA==
-length: 3465
+edSignature: j6/s5PuhmQfQGDtrH8MFhTcobN6WOtiVxKTUeYO7anLX11Z7BbtAva+NSY/fSBpdPETaZFxbjlpoHKqmRVQqDw==
+length: 3294
 -->
