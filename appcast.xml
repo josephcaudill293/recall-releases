@@ -6,6 +6,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Recall</title>
         <item>
+            <title>0.1.21</title>
+            <pubDate>Sun, 29 Nov 2026 17:34:22 -0500</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>0.1.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Runs LTC output start, stop, and recovery on a background queue so Mix Audit stays responsive if Core Audio stalls.
+- Waits for one recovery attempt at a time, retries after recoverable failures, and prevents a canceled attempt from resuming LTC.
+- Reports stalled recovery in the app and logs output recovery diagnostics.
+]]></description>
+            <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.21/MixAudit-macOS.zip" length="6488405" type="application/octet-stream" sparkle:edSignature="5C1WvIDNzjC4PscurPkgwrVq1GO1Z68iFXRUEF0q+0hhA+Pe3joWLNkv0tOUdo8NlArpLISr5kJVTBqelJpUBw=="/>
+        </item>
+        <item>
             <title>0.1.20</title>
             <pubDate>Sun, 29 Nov 2026 11:29:19 -0500</pubDate>
             <sparkle:version>21</sparkle:version>
@@ -29,19 +41,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.19/MixAudit-macOS.zip" length="6439532" type="application/octet-stream" sparkle:edSignature="9Sw6pPjIRgJx1DLuYU5hkIyMAyxaBlEm9capsi9IdMZPXehfvKxbgcSV1J+v9Ttv3lY6BqZCYwPNg6d9u9TLAg=="/>
         </item>
-        <item>
-            <title>0.1.18</title>
-            <pubDate>Mon, 23 Nov 2026 15:35:53 -0500</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>0.1.18</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Adds Internal Test playback with Play, Pause, and a scrubber. Recall follows its own clock and applies existing safes when armed.
-]]></description>
-            <enclosure url="https://github.com/josephcaudill293/recall-releases/releases/download/v0.1.18/Recall-macOS.zip" length="2296355" type="application/octet-stream" sparkle:edSignature="VYrthnzfqGcscBsnlPQ8j5vtVZURPIbs5qsilLZyHpFtMOfNU05rtq7O92qADdABWMwxu6aoPmJwp//7rJWYCA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 5WRz5+eef2EUlDwT4UWTUG/cPBdhabK8sAZtE1Ex8jyVK93AqRjB2IBgk2S8isjDZ4ylguvjUR8L9TDqMOu9Dg==
-length: 3270
+edSignature: /PkeVUDkaQobyfzgL25clW8D5P7eFjTRtdPjNvWfba5x5lmZJ6r9jIGCeTJyHkuNrmAb1C1lakOs9OKTOwpICA==
+length: 3465
 -->
